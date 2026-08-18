@@ -49,3 +49,19 @@ a{
     width: 200px;
     flex-shrink: 0;
 }
+.Second{
+    background-color: antiquewhite;
+    display: flex;
+    flex-direction: column;
+}
+h2{
+    text-align: center;
+}
+.services{
+    display: flex;
+    justify-content: space-around;
+}
+.iconic{
+    height: 72px;
+    width: 72px;
+}
