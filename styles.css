@@ -1,7 +1,7 @@
 body{
     margin: 0;
    min-height: 100vh;
-   width: max-content;
+   width: 100vwgi;
    
     display: flex;
     flex-direction: column;
@@ -30,4 +30,22 @@ body{
 }
 a{
     text-decoration: none;
+}
+.First{
+    background-color: #0A3D2E;
+    display: flex;
+    justify-content: space-between;
+    gap: 200px;
+}
+.hero-section{
+    color: white;
+   flex-basis: 100p;
+   display: flex;
+   flex-direction: column;
+   flex-wrap: wrap;
+}
+.mockup{
+    height: 300px;
+    width: 200px;
+    flex-shrink: 0;
 }
