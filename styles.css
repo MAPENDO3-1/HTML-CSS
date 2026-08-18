@@ -65,3 +65,18 @@ h2{
     height: 72px;
     width: 72px;
 }
+.third{
+    display: flex;
+    flex-direction: column;
+}
+.testimony{
+font-size: 36px;
+font-style:italic;
+margin-bottom: 0;
+}
+.author{
+margin: 0;
+text-align: center;
+font-weight: bold;
+
+}
