@@ -30,6 +30,7 @@ body{
 }
 a{
     text-decoration: none;
+    color: white;
 }
 .First{
     background-color: #0A3D2E;
@@ -78,5 +79,33 @@ margin-bottom: 0;
 margin: 0;
 text-align: center;
 font-weight: bold;
+}
+.inside{
+    background-color: #43B02A;
+    border: #43B02A 1px solid;
+    margin-top: 30px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-around;
+}
+.text{
+color: white;
+}
+.sign{
+border-radius: 8px;
+border: white 1px solid;
+height: 32px;
+align-items: center;
+margin-top: 30px;
+color: white;
+background-color: #43B02A;
+}
+.footer{
+    background-color: #0A3D2E;
+    color: #43B02A;
+    text-align: center;
 
 }
