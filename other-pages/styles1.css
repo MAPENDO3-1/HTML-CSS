@@ -1,19 +1,94 @@
 body{
     margin: 0px;
-    background-color: lavenderblush;
+    background-color: #fec089;
     display:flex;
+    flex: auto;
     
 }
 .left-side{
-    
+    background: url(/images/bachground-sunset.jpg);
+     background-size: cover;
+     height: 100vh;
+      background-repeat: no-repeat;
+         background-position: center center;
+background-attachment:fixed;
+
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+flex:1;
+ 
+}
+
+.icondiv{
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
+    /* From https://css.glass */
+background: rgba(29, 18, 18, 0.47);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(3.2px);
+-webkit-backdrop-filter: blur(3.2px);
+border: 1px solid rgba(255, 255, 255, 0.37);
+
+text-align: center;
+align-items: center;
+}
+
+#logo{
+    height: 50px;
+    width: max-content;
+    padding: 10px;
+    align-items: center;
    
 }
 .right-side{
+flex: 1.5;
+display: flex;
+flex-direction: column;
+
+
+
+
+
+
+/* CSS HEX */ 
+--color-fec089:  #fec089;
+--color-bf7454: #bf7454;
+
+
+
+/* SCSS RGB */
+--color-bf7454: rgba(191,116,84,1);
+
+
+
+
 
 }
-.background{
-    height: 500px;
-    width: 500px;
+.heading{
+    
+  /* Adds a standard subtle shadow */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+    
+
+.center{
+  box-shadow: 0 0 15px 3px rgba(10, 10, 10, 0.25); /* Blue glow */
+}
+
+
+.base{
+   
+}
+#up-text{
+    margin-top: 100px;
+
+}
+#down-text{
+    
 
 }
 
