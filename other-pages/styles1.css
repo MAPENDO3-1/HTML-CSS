@@ -1,13 +1,29 @@
-body{
-    margin: 0px;
-    background-color: #fec089;
-    display:flex;
-    flex: auto;
-    
+@font-face{
+    font-family:  GeistSans;
+    src: url(/_next/static/media/028c0d39d2e8f589-s.p.woff2) format("woff2");
+    font-display: swap;
+   font-weight: 100 900;
 }
+
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0px;
+    width:100vw;
+    height:100vh;
+    padding:0px;
+    display:flex;
+    flex: auto;  
+
+}
+
+:root{
+    /* CSS HEX */ 
+--color-fec089:  #fec089;
+--color-bf7454: #bf7454;
+}
+
 .left-side{
-    background: url(/images/bachground-sunset.jpg);
-     background-size: cover;
+ background-image: url(/images/bachground-sunset.jpg);    background-size: cover;
      height: 100vh;
       background-repeat: no-repeat;
          background-position: center center;
@@ -17,7 +33,8 @@ display: flex;
 flex-direction: column;
 justify-content: space-between;
 flex:1;
- 
+min-width: 30%; 
+color: var(--input-border-clr);
 }
 
 .icondiv{
@@ -34,6 +51,7 @@ border: 1px solid rgba(255, 255, 255, 0.37);
 
 text-align: center;
 align-items: center;
+color: var(--color-bf7454);
 }
 
 #logo{
@@ -47,48 +65,128 @@ align-items: center;
 flex: 1.5;
 display: flex;
 flex-direction: column;
-
-
-
-
-
-
-/* CSS HEX */ 
---color-fec089:  #fec089;
---color-bf7454: #bf7454;
-
-
-
 /* SCSS RGB */
 --color-bf7454: rgba(191,116,84,1);
-
-
-
-
-
 }
 .heading{
-    
   /* Adds a standard subtle shadow */
   box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
 }
+
+#up-text{
+    margin-top: 100px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1.3rem;
+
+
+}
+#down-text{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+margin-bottom: 30px;
+text-transform: capitalize;
+font-style: oblique;
+margin-top: 10px;
+ font-size: 1.6rem;
+}
+
 
     
 
 .center{
   box-shadow: 0 0 15px 3px rgba(10, 10, 10, 0.25); /* Blue glow */
+  display: flex;
+  flex-direction: column;
+
+  justify-content: space-around;
+  gap: 10px;
+
+}
+.header{
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.inputs{
+    display: flex;
+    gap: 30px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+.left-input{
+display: flex;
+flex-direction: column;
+
+}
+.right-input{
+   display: flex;
+flex-direction: column;
 }
 
 
-.base{
-   
-}
-#up-text{
-    margin-top: 100px;
 
-}
-#down-text{
-    
 
+
+
+
+
+
+
+
+
+
+
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+	
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
 }
 
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Increase line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
