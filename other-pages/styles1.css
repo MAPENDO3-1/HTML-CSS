@@ -71,6 +71,7 @@ flex-direction: column;
 .heading{
   /* Adds a standard subtle shadow */
   box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+
 }
 
 #up-text{
@@ -105,8 +106,13 @@ margin-top: 10px;
 .header{
     margin-top: 10px;
     margin-left: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #bf7454;
 }
 .inputs{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:var(--color-bf7454);
+    text-transform: capitalize;
     display: flex;
     gap: 30px;
     margin-left: 20px;
@@ -123,7 +129,29 @@ flex-direction: column;
 flex-direction: column;
 }
 
-
+button{
+    border:none;
+    background-color: var(--color-bf7454);
+    color:white;
+    padding: 1em 2em 1em 2em;
+    border-radius: 7px;
+    font-weight: bolder;
+    cursor: pointer;
+    margin-top:2em;
+}
+.base{
+    margin-left: 2em;
+    margin-top: 2em;
+}
+.texting{
+    margin: 10px;
+   
+}
+a{
+     list-style:none;
+     text-decoration: none;
+     color:var(--color-bf7454);
+}
 
 
 
